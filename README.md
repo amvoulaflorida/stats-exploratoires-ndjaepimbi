@@ -14,19 +14,21 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
    Les figures à montrer ici s'enregistrent dans figures/ avec sauver_figure(fig, "nom") dans le notebook.
 -->
 
-# Titre de votre projet
+# Analyse exploratoire des aéroports du monde
 
-**Équipe :** Prénom Nom, Prénom Nom · Statistiques exploratoires · *date*
+**Équipe :** Naisia Florida NDJAEPIMBI AMVOULA · Statistiques exploratoires · *17 décembre 2026*
 
-**Jeu de données :** *nom du jeu* ([fiche](catalogue/nom_du_jeu/FICHE.md))
+**Jeu de données :** *aeroports* ([fiche](catalogue/nom_du_jeu/FICHE.md))
 
 ## Question
 
-*En deux ou trois phrases : ce que vous avez voulu savoir, et vos questions de départ.*
+*Ce projet vise à analyser la répartition des terrains d'aviation dans le monde. Il cherche notamment à savoir si l'altitude varie selon les continents et si la présence de vols réguliers dépend du continent.*
 
 ## Jeu de données
 
-*Une ou deux phrases : source, licence, ce que représente une ligne, combien de lignes vous avez gardées après la préparation.*
+*Les données proviennent d'OurAirports, une base collaborative en accès libre. Chaque ligne représente un terrain d'aviation (aéroport, héliport ou hydrobase). Le fichier contient 72 750 lignes et 14 colonnes. Les données présentent des valeurs manquantes, notamment pour l'altitude et les caractéristiques des pistes.*
+
+Licence : domaine public.
 
 ## Reproduire l'analyse
 
@@ -43,9 +45,9 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 *3 résultats, chacun avec son chiffre. Une figure, suivie d'une phrase de lecture.*
 
-1. 
-2. 
-3. 
+1. Altitude selon les continents : le test de Kruskal-Wallis indique une différence statistiquement significative entre les continents (H = 3440,173 ; p < 0,001).
+2. Vols réguliers selon les continents : le test du khi-deux montre une association statistiquement significative, mais faible (χ² = 1203,61 ; V de Cramér = 0,129).
+3. Altitude et longueur des pistes : la corrélation est presque nulle (Pearson = 0,056 ; Spearman = 0,015).
 
 ![Titre de la figure](figures/nom_de_la_figure.png)
 
@@ -53,8 +55,9 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 ## Limites
 
-- 
-- 
+- Certaines variables comportent des valeurs manquantes, ce qui réduit le nombre d'observations utilisées selon les analyses.
+- Les continents sont représentés de manière inégale, notamment l'Antarctique.
+- Les associations statistiques ne prouvent pas de lien de causalité.
 
 ## Répartition du travail
 
@@ -62,9 +65,8 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 ## Usage de l'IA
 
-*Outils utilisés (ChatGPT, Claude, Copilot…), ce que vous leur avez demandé, pour quelle partie, et ce que vous avez gardé ou modifié. Si vous n'en avez pas utilisé, écrivez-le.*
-
+*ChatGPT a été utilisé pour comprendre les notions statistiques, corriger certaines erreurs de code *
 ## Sources
 
-- Données : *la citation donnée en bas de la fiche du jeu*
-- Code repris d'un site ou d'un tutoriel : *lien, et partie du notebook concernée*
+- Données : *OurAirports, ourairports-data, extraction du 15 décembre 2026. *
+- Licence : *domaine public.*
